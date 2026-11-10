@@ -6,3 +6,5 @@ Aportara datos mios como edad, pais, lo que me gusta hacer, etc.
 UNICO METODO DE CONTACTO ES MI DC
 
 DC: borregoleal
+
+RETIRADO!!
